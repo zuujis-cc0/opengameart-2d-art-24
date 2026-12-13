@@ -1,0 +1,63 @@
+TERRAIN INFO
+
+Provided is a very simple set of terrain tiles meant to not distract from
+the sprites engaging in battle on top of them. The terrain tiles are in
+terrains/ and there is a no-palette variant in the blank_palette download;
+the palette for the latter is in palettes/palette296.png , with alternate
+versions at higher numbers. The style here is very subtle for most types
+of terrain, with different colors and sometimes different patterns for the
+various terrains.
+
+The tiles here can be stacked to make different heights, and slopes are
+provided to allow some transition between elevations. If you're considering
+having different elevations in your game, you should think about if the
+presence of different heights actually improves the game's quality. Not
+having heights eliminates the possibility of a high-elevation piece of
+terrain in the foreground blocking the view of important events behind it
+at a lower elevation, but having nice sloped terrain can look less
+artificial. It's up to you.
+
+The naming convention used here is (sections in braces are explained below):
+{Name}_{SE_}{SW_}{NW_}{NE_}Huge_face{3}_0.png
+
+Name is always present, and can be any of the 15 types used in this set:
+Road, Plains, Forest, Jungle, Hill, Mountain, Ruins, Sand, Ice, River, Ocean,
+Pit, Volcano, Poison, or Warning. Some of these are meant to indicate things
+other than terrain info; Warning could flash as a replacement of another
+terrain to indicate something like a highlight or a danger marker, and Poison
+more specifically could flash-replace another terrain to indicate it is
+infected, polluted, radioactive, or is some other hazard.
+
+If you want to use sloped tiles, then you can specify which side slopes down
+by including that side in the name, in the order shown. If you want only one
+side to have a slope, you only include that side's direction, like:
+Jungle_NW_Huge_face0_0.png
+If you want two sides to have a slope, just use those two sides, and so on:
+Jungle_SE_NW_Huge_face0_0.png
+There are no slopes that go up in elevation; you can instead make a tile's
+neighbor slope down to meet the lower tile.
+
+The face can be changed to alter the rotation of the texture used on the tile,
+but it does not change the shape of the slopes; this is meant solely to reduce
+how obvious it is that the tiles repeat, and to make things look more varied.
+The face can be 0, 1, 2, or 3, and is always present.
+
+You can customize the colors of the terrains by changing the palette like
+any other indexed-color image, or in code using the versions in
+blank_palette/terrains  and changing the palette in palettes/palette296.png
+or the higher-numbered palettes, which have some brightness variants.
+
+Some games that use the blank palettes can reduce the number of blank terrain
+images used by only using one style for several images that are identical
+except for their coloring. A block of palettes is available in
+palettes\HumansTerrainsAlternate.png that is set up for this. Palettes 208-222
+in that file are meant for the terrains listed earlier, in the same order (that
+is, Road, Plains, Forest, Jungle, Hill, Mountain, Ruins, Sand, Ice, River,
+Ocean, Pit, Volcano, Poison, Warning), and if the palette is changed, then the
+images for Hill can be used for Plains, Forest, Jungle, Hill, Mountain, Ruins,
+Sand, and Ice. However, Road, River, Ocean, Pit, Volcano, Poison, and Warning
+should use their original images if they are used at all. The palettes in that
+image only include human and terrain palettes, not alien palettes, but you can
+copy the last section of terrain palettes into another block of palettes if you
+want the aliens in there as well (it could be more than 256 rows, though).
+

@@ -1,0 +1,22 @@
+TERRAIN INFO
+
+Provided is a very simple set of terrain tiles meant to not distract from
+the sprites engaging in battle on top of them. The terrain tiles are in
+terrains/ and there is a no-palette variant in the blank_palette download;
+the palette for the latter is in palettes/palette320.png , with alternate
+versions at higher numbers. The style here is something like a camo
+pattern, which is fitting for a military theme, but with different colors
+and patterns for different specific terrains.
+
+The tiles here don't have heights, because they are a bit of a hassle to
+use in games and it's hard (for me) to think of games where the presence
+of different heights actually improves the game's quality. Not having
+heights also eliminates the possibility of a high-elevation piece of
+terrain in the foreground blocking the view of important events behind it
+at a lower elevation.
+
+You can customize the colors of the terrains by changing the palette like
+any other indexed-color image, or in code using the versions in
+blank_palette/terrains  and changing the palette in palettes/palette320.png
+or the higher-numbered palettes, which have some brightness variants.
+
