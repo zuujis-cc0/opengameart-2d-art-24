@@ -48,12 +48,6 @@ Every file is listed in [MANIFEST.tsv](MANIFEST.tsv) with its size and SHA-256. 
 | <a href="rpg-inventory"><img src="previews/rpg-inventory.jpg" width="160" alt="RPG Inventory"></a><br><b><a href="rpg-inventory">RPG Inventory</a></b><br><sub>by itsmars · <a href="https://opengameart.org/content/rpg-inventory">source</a></sub> | <a href="rpg-man"><img src="previews/rpg-man.png" width="160" alt="RPG MAN"></a><br><b><a href="rpg-man">RPG MAN</a></b><br><sub>by Hyptosis · <a href="https://opengameart.org/content/rpg-man">source</a></sub> | <a href="rpg-tileset-32x32"><img src="previews/rpg-tileset-32x32.png" width="160" alt="RPG Tileset 32x32"></a><br><b><a href="rpg-tileset-32x32">RPG Tileset 32x32</a></b><br><sub>by gfx0 · <a href="https://opengameart.org/content/rpg-tileset-32x32">source</a></sub> | <a href="rpg-tooltip"><img src="previews/rpg-tooltip.jpg" width="160" alt="RPG Tooltip"></a><br><b><a href="rpg-tooltip">RPG Tooltip</a></b><br><sub>by itsmars · <a href="https://opengameart.org/content/rpg-tooltip">source</a></sub> |
 | <a href="rpg-ui-buttonsicons"><img src="previews/rpg-ui-buttonsicons.png" width="160" alt="RPG UI BUTTONS/ICONS"></a><br><b><a href="rpg-ui-buttonsicons">RPG UI BUTTONS/ICONS</a></b><br><sub>by lukems-br · <a href="https://opengameart.org/content/rpg-ui-buttonsicons">source</a></sub> | <a href="rpgmaker-style-doors"><img src="previews/rpgmaker-style-doors.png" width="160" alt="RPGmaker-style doors"></a><br><b><a href="rpgmaker-style-doors">RPGmaker-style doors</a></b><br><sub>by Tom L · <a href="https://opengameart.org/content/rpgmaker-style-doors">source</a></sub> |  |  |
 
-### Not copied here
-
-These files are over GitHub's 100 MB limit; get them from OpenGameArt:
-
-- `pixvoxel-very-diverse-isometric-wargame-sprites/Diverse_PixVoxel_Wargame_Iso_A.7z` (110.0 MB), from [[PixVoxel] Very Diverse Isometric Wargame Sprites](https://opengameart.org/content/pixvoxel-very-diverse-isometric-wargame-sprites)
-
 ---
 
 Kept up to date by this repository's own [update workflow](.github/workflows/update.yml), with code and plan from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror). Something wrong? [Open an issue there](https://github.com/zuujis-cc0/cc0-mirror/issues/new) or use the [private report form](https://games.zuujis.com/report).
